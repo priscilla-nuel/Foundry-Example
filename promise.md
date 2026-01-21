@@ -1,0 +1,1 @@
+I promise to never to use my private keys associated with real money in plain text
